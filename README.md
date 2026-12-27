@@ -27,5 +27,7 @@ A customer support chatbot built with Streamlit, pandas and Llama 3.2 (Ollama).
 ## Demo login
 Name: `Bhavana S` / `shop123`, order id: `ORD1099`.
 
+![Chatbot screenshot](screenshot.png)
+
 All data is fictional.
 
